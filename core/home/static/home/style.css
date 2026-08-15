@@ -1,0 +1,640 @@
+*{
+            margin: 0;
+            padding: 0;
+        }
+
+        body{
+            background: linear-gradient(135deg, #4e4e4e, #161616, #4e4d4d);
+            color: white;
+            font-family: "Noto Sans Georgian", sans-serif;
+        }
+
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            opacity: 0.99;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 60px;
+            background-color: #333333;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); 
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li {
+            list-style: none;
+            margin: 0 23px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            transition: color 0.3s, font-size 0.3s;
+        }
+
+        nav ul li a:hover {
+            font-size: 1.02rem;
+            color: lavender;
+        }
+
+        body {
+            margin: 0;
+            padding-top: 60px;
+        }
+
+        .left{
+            font-size: 1.7rem;
+            font-family: "Poppins", sans-serif;
+            font-weight: 600;
+            font-style: normal;
+
+        }
+
+
+        .contact-btn {
+            background-color: #000000; 
+            color: #ffffff;      
+            text-decoration: none;
+            padding: 10px 20px;          
+            border: none;       
+            border-radius: 8px;       
+            cursor: pointer;                
+            font-size: 14px;    
+            font-weight: 500;               
+            transition: background-color 0.3s ease;
+        }
+
+        .contact-btn:hover {
+            background-color: #333333;   
+        }
+
+        .firstsection {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin: 90px 0;
+            align-items: center;
+            scroll-margin-top: 90px;
+
+        }
+
+        .firstsection > div{
+            width: 35%;
+        }
+
+        .leftsection img {
+            width: 70%;
+            margin: 30px auto;
+            display: block;
+
+        }
+
+
+        .rightsection{
+            font-size: 3rem;
+
+        }
+
+        .purple{
+            color: blueviolet;
+            font-size: 3.2rem;
+            font-weight: 600;
+        }
+
+        #element{
+            color: blueviolet;
+            white-space: nowrap;
+        }
+
+        .r-btn{
+            background-color: rgb(3, 14, 71);
+            font-family: "Inter", sans-serif;
+            color: white;
+            padding: 17px 15px 15px 15px;
+            border: none;
+            border-radius: 8px;
+            font-size: 19px;
+            cursor: pointer;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        .r-btn:hover{
+            background-color: lavender;
+            color: black;  
+            font-size: 20px;
+        }
+
+        .c-btn{
+            background-color: rgb(3, 14, 71);
+            font-family: 'Inter', sans-serif;
+            color: white;
+            padding: 17px 15px 15px 15px;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            margin-top: 20px;
+            cursor: pointer;
+            transition: background-color 0.3s ease, color 0.3s ease;
+            text-decoration: none;
+        }
+
+        .c-btn:hover{
+            background-color: lavender;
+            color: black;
+            font-size: 20px;
+        }
+
+        .social-links2 {
+          list-style: none; /* Remove bullets */
+          padding: 0;
+          margin: 20px 0 0 10px; /* 20px margin on top */
+          display: flex; /* Arrange side-by-side */
+          gap: 40px; /* Space between icons */
+          
+        }
+
+        .social-links2 li a {
+          color: white; /* Icon color */
+          font-size: 30px; /* Icon size */
+          transition: color 0.3s ease; /* Smooth hover effect */
+        }
+
+        .social-links2 li a:hover {
+          color: lavender; /* Slightly lighter on hover */
+          font-size: 35px;
+        }
+
+
+        .secondsection{
+            display: flex;
+            justify-content: center;
+            gap: 100px;
+            align-items: center;
+        }
+
+        .secondsection > div{
+            width: 35%;
+        }
+
+        .leftsection2 h1{
+            color: blueviolet;
+            font-size: 3rem;
+        }
+
+        .leftsection2 p{
+            font-size: 1.5rem;
+            font-family: "Noto Sans Georgian", sans-serif;
+            margin-top: 10px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        #about {
+            padding-top: 80px;
+            margin-top: -80px;
+        }
+
+
+        .thirdsection {
+            margin: 50px;
+        }
+        .headersection{
+            font-size: 2.5rem;
+            color: blueviolet;
+            text-align: center;
+            justify-content: center;
+
+        }
+
+        #skills {
+            padding: 60px 20px;
+            }
+
+            #skills .skills-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px 60px;
+            max-width: 1200px;
+            margin: 40px auto;
+            }
+
+            #skills .skill-card {
+            background: #1c1c1c;
+            color: #fff;
+            padding: 40px 20px;
+            border-radius: 20px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            font-size: 25px;
+            font-weight: 600;
+            flex: 1 1 250px;
+            max-width: 280px;
+            min-height: 150px;
+            transition: all 0.3s ease-in-out;
+            cursor: default;
+            }
+
+            #skills .skill-card span {
+            display: block;
+            font-size: 14px;
+            font-weight: 400;
+            margin-top: 8px;
+            color: #bbb;
+            }
+
+            #skills .skill-card:hover {
+            transform: translateY(-5px) scale(1.03);
+            box-shadow: 0 8px 20px rgba(0, 255, 200, 0.2);
+            background-color: #222;
+            }
+
+            /* Responsive */
+            @media (max-width: 992px) {
+            #skills .skill-card {
+                flex: 1 1 calc(45% - 40px);
+            }
+            }
+
+            @media (max-width: 600px) {
+            #skills .skill-card {
+                flex: 1 1 100%;
+            }
+            }
+
+        .fourthsection {
+            margin: 50px 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .certificateheader {
+            font-size: 2.5rem;
+            color: blueviolet;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .fourthcontainer {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+        }
+
+        .swiper {
+            width: 90%;
+            max-width: 1200px;
+            padding-bottom: 40px;
+        }
+
+        .swiper-slide {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 10px;
+        }
+
+        .swiper-slide img {
+            width: 100%;
+            max-width: 500px;
+            height: auto;
+            object-fit: contain;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            cursor: zoom-in;
+            margin-bottom: 35px;
+        }
+
+        .swiper-pagination-bullet {
+          background-color: white !important;
+        }
+
+      
+
+
+        /* Zoom Modal Styles */
+        .zoom-modal {
+            display: none;
+            position: fixed;
+            z-index: 9999;
+            padding-top: 80px;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgba(0,0,0,0.9);
+        }
+
+        .zoom-modal-content {
+            margin: auto;
+            display: block;
+            max-width: 90%;
+            max-height: 80%;
+            border-radius: 10px;
+        }
+
+        .zoom-close {
+            position: absolute;
+            top: 30px;
+            right: 50px;
+            color: #fff;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .zoom-close:hover {
+            color: #ccc;
+        }
+
+        #certification {
+            padding-top: 120px;
+            margin-top: -120px;
+        }
+
+        .contact-section {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 60px 20px;
+        }
+
+        .contact-box {
+        display: flex;
+        background-color: #444;
+        color: #fff;
+        border-radius: 20px;
+        padding: 40px;
+        max-width: 900px;
+        width: 100%;
+        gap: 30px;
+        flex-wrap: wrap;
+        margin-top: 40px;
+        }
+
+        .form-side {
+        flex: 1 1 300px;
+        }
+
+        .form-side h2 {
+        margin-bottom: 30px;
+        font-size: 2.5rem;
+        color: white;
+        }
+
+        .contact-form label {
+        display: block;
+        margin: 10px 0 5px;
+        font-weight: bold;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+        width: 100%;
+        padding: 10px;
+        border-radius: 10px;
+        border: none;
+        margin-bottom: 10px;
+        font-size: 1rem;
+        }
+
+        .contact-form textarea {
+        resize: none;
+        }
+
+        .contact-form button {
+        background-color: rgb(3, 14, 71);
+            font-family: 'Inter', sans-serif;
+            color: white;
+            padding: 15px 20px;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            margin-top: 20px;
+            cursor: pointer;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        .contact-form button:hover {
+            background-color: lavender;
+            color: black;
+            font-size: 20px;
+        }
+
+        .image-side {
+        flex: 1 1 250px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        }
+
+        .image-side img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 12px;
+        }
+
+        #contact {
+            padding-top: 80px;
+            margin-top: -80px;
+        }
+
+        .success-message {
+            color: rgb(212, 244, 212);
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .footer {
+        background-color: #2c2c2c;
+        color: #e0e0e0;
+        padding: 40px 20px;
+        font-family: 'Segoe UI', sans-serif;
+        }
+
+        .footer-columns {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 30px;
+        border-bottom: 1px solid #555;
+        padding-bottom: 30px;
+        }
+
+        .footer-col {
+        flex: 1 1 250px;
+        }
+
+        .footer-col h3 {
+        font-size: 1.2rem;
+        margin-bottom: 15px;
+        font-weight: bold;
+        }
+
+        .footer-col ul {
+        list-style: none;
+        padding: 0;
+        }
+
+        .footer-col li {
+        margin-bottom: 8px;
+        }
+
+        .footer-col a {
+        text-decoration: none;
+        color: #e0e0e0;
+        }
+
+        .footer-col a:hover {
+        text-decoration: underline;
+        }
+
+        .social-links i {
+        margin-right: 10px;
+        }
+
+        .footer-bottom {
+        text-align: center;
+        margin-top: 20px;
+        font-size: 0.9rem;
+        color: #aaa;
+        }
+
+
+
+        /* Tablet adjustments */
+@media (max-width: 992px) {
+  /* First & second sections stack */
+  .firstsection, .secondsection {
+    flex-direction: column;
+    gap: 40px;
+    text-align: center;
+  }
+  .firstsection > div, .secondsection > div {
+    width: 90%;
+  }
+
+  /* Font scaling */
+  .rightsection, .leftsection2 h1 {
+    font-size: 2rem;
+  }
+  .purple {
+    font-size: 2.2rem;
+  }
+
+  nav ul li {
+    margin: 0 15px;
+  }
+}
+
+/* Mobile adjustments */
+@media (max-width: 600px) {
+  /* Navbar stack */
+  nav {
+    flex-direction: column;
+    height: auto;
+    padding: 10px 0;
+  }
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+  nav ul li {
+    margin: 8px 0;
+  }
+
+  /* First section */
+  .firstsection, .secondsection {
+    flex-direction: column;
+    gap: 30px;
+  }
+  .firstsection img, .secondsection img {
+    width: 100%;
+  }
+  .rightsection {
+    font-size: 1.5rem;
+  }
+  .purple {
+    font-size: 1.7rem;
+  }
+
+  /* Skills grid */
+  #skills .skill-card {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+
+  /* Contact section */
+  .contact-box {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  /* Footer */
+  .footer-columns {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+
+/* Default hamburger hidden on large screens */
+.hamburger {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+  color: white;
+}
+
+/* Mobile & tablet styles */
+@media (max-width: 992px) {
+  nav {
+    flex-wrap: wrap;
+    padding: 10px 20px;
+  }
+
+  /* Show hamburger */
+  .hamburger {
+    display: block;
+  }
+
+  /* Hide nav links by default */
+  #nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background-color: #333333;
+    text-align: center;
+    padding: 10px 0;
+  }
+
+  /* Show menu when active */
+  #nav-links.active {
+    display: flex;
+  }
+
+  nav ul li {
+    margin: 10px 0;
+  }
+}
+
+

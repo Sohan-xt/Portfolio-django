@@ -1,0 +1,264 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORTFOLIO</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@100..900&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Sans+Georgian:wght@100..900&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'home/style.css' %}">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="left">Sohan's Portfolio</div>
+
+      <!-- Hamburger icon -->
+      <div class="hamburger" onclick="toggleMenu()">
+        ☰
+      </div>
+
+      <div class="right">
+        <ul id="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#certification">Certifications</a></li>
+          <li><a href="#contact" class="contact-btn">CONTACT</a></li>
+        </ul>
+      </div>
+    </nav>
+
+  </header>
+
+  <main>
+    <section class="firstsection" id="home">
+        <div class="leftsection">
+            <img src="{% static 'home/images/profile-pic.png' %}">
+        </div>
+        <div class="rightsection">
+            Hi, My Name is <span class="purple">Sohan</span> 
+            <div>And i am a passionate</div>
+            <span id="element"></span><br>
+            <a href="{% static 'home/sohan das resume.pdf' %}" target="_blank">
+            <button class="r-btn">RESUME</button></a>
+            <a href="#contact" class="c-btn">CONTACT</a>
+            <ul class="social-links2">
+              <li> <a href="https://www.linkedin.com/in/sohan-das-b922541a6/"><i class="fab fa-linkedin"></i></a></li>
+              <li><a href="https://x.com/das_7t3"><i class="fab fa-twitter"></i> </a></li>
+              <li><a href="https://www.instagram.com/sohan_ds_/"><i class="fab fa-instagram"></i> </a></li>
+              <li><a href="https://github.com/Sohan-xt"><i class="fab fa-github"></i> </a></li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="secondsection" id="about">
+        <div class="leftsection2">
+            <h1>ABOUT ME</h1>
+            <p>I am currently pursuing bachelor of technology in Computer Science and Engineering from JIS University. I'm a passionate Computer Science student with a strong interest in software development, web technologies, and problem-solving. I aim to achieve my career goals and work hard with all my dignity.</p>
+        </div>
+        <div class="rightsection2">
+            <img src="{% static 'home/images/Programmer-PNG-Images-HD.png' %}">
+        </div>
+    </section>
+
+
+    <section class="thirdsection" id="skills">
+        <div class="headersection">
+            <h1>SKILLS</h1>
+        </div>
+
+        <div class="skills-grid">
+            <div class="skill-card"><img src="{% static 'home/images/frontend.png' %}"style="width: 70px;">HTML & CSS<br><span>Frontend Development</span></div>
+            <div class="skill-card"><img src="{% static 'home/images/java.png' %}" style="width: 70px;">Java<br><span>Programming Language</span></div>
+            <div class="skill-card"><img src="{% static 'home/images/database.png' %}" style="width: 70px;">Database<br><span>Design & Management</span></div>
+            <div class="skill-card"><img src="{% static 'home/images/uiux.png' %}" style="width: 200px;">UI/UX<br><span>Interface Design</span></div>
+            <div class="skill-card"><img src="{% static 'home/images/django.png' %}" style="width: 90px;">Django<br><span>Backend Framework</span></div>
+        </div>
+    </section>
+
+    <section class="fourthsection" id="certification">
+    <div class="certificateheader">
+        <h1>CERTIFICATES</h1>
+    </div>
+    <div class="fourthcontainer">
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <img src="{% static 'home/images/nptel_java.png' %}" alt="Java" class="zoomable">
+                </div>
+                <div class="swiper-slide">
+                    <img src="{% static 'home/images/gfg_web.png' %}" alt="Web" class="zoomable">
+                </div>
+                <div class="swiper-slide">
+                    <img src="{% static 'home/images/ardent_industrialvisit.png' %}" alt="Industrial Visit" class="zoomable">
+                </div>
+                <div class="swiper-slide">
+                    <img src="{% static 'home/images/hplife_datasc.png' %}" alt="Data Science" class="zoomable">
+                </div>
+                <div class="swiper-slide">
+                    <img src="{% static 'home/images/infosis_aiforall.png' %}" alt="AI For All" class="zoomable">
+                </div>
+                <div class="swiper-slide">
+                    <img src="{% static 'home/images/ardent_django.png' %}" alt="Django" class="zoomable">
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+        </div>
+    </div>
+
+    <!-- Zoom Modal -->
+    <div id="zoomModal" class="zoom-modal">
+        <span class="zoom-close">&times;</span>
+        <img class="zoom-modal-content" id="zoomImg">
+    </div>
+</section>
+
+  <section class="contact-section" id="contact">
+  <div class="contact-box">
+    <div class="form-side">
+      <h2>Get In Touch</h2>
+
+      {% if success %}
+          <div class="success-message">
+              ✅ Your message has been sent successfully!
+          </div>
+      {% endif %}
+
+      <form method="POST" class="contact-form">
+        {% csrf_token %}
+
+        <label for="name">NAME</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">EMAIL</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="message">MESSAGE</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+
+        <button type="submit">SUBMIT</button>
+      </form>
+    </div>
+    <div class="image-side">
+          <img src="{% static 'home/images/contactpg-img.png' %}" alt="Contact Illustration" />
+      </div>
+  </div>
+</section>
+
+
+      <footer class="footer">
+    <div class="footer-columns">
+      <!-- Column 1: Personal Details -->
+      <div class="footer-col">
+        <h3>PERSONAL DETAILS :</h3>
+        <p>16/7, TALPUKUR ROAD,<br>DURGACHAK, HALDIA,<br>WEST BENGAL</p><br>
+        <p>sohandas9434@gmail.com</p><br>
+        <p>9749699762</p>
+      </div>
+
+      <!-- Column 2: Site Map -->
+      <div class="footer-col">
+        <h3>SITE MAP :</h3>
+        <ul>
+          <li><a href="#home">HOME</a></li>
+          <li><a href="#about">ABOUT</a></li>
+          <li><a href="#skills">SKILLS</a></li>
+          <li><a href="#certification">CERTIFICATION</a></li>
+          <li><a href="#contact">CONTACT ME</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Social Media -->
+      <div class="footer-col">
+        <h3>SOCIAL MEDIA :</h3>
+        <ul class="social-links">
+          <li><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/sohan-das-b922541a6/">SOHAN Das</a></li>
+          <li><i class="fab fa-twitter"></i> <a href="https://x.com/das_7t3">@das_7t3</a></li>
+          <li><i class="fab fa-facebook"></i> <a href="#">Sohan Das</a></li>
+          <li><i class="fab fa-instagram"></i> <a href="https://www.instagram.com/sohan_ds_/">@sohan_ds_</a></li>
+          <li><i class="fab fa-github"></i> <a href="https://github.com/Sohan-xt">Sohan-xt</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Sohan Das. All rights reserved.</p>
+    </div>
+  </footer>
+
+
+
+  </main>
+  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- Setup and start animation! -->
+  <script>
+    var typed = new Typed('#element', {
+      strings: ['Btech Undergrad','UI/UX Designer','Full Stack Web Developer'],
+      typeSpeed: 70,
+    });
+
+  const swiper = new Swiper('.mySwiper', {
+    loop: true,
+    spaceBetween: 30,
+    pagination: {
+      el: '.swiper-pagination',
+      clickable: true,
+    },
+    navigation: {
+      nextEl: '.swiper-button-next',
+      prevEl: '.swiper-button-prev',
+    },
+    slidesPerView: 1,
+    breakpoints: {
+      768: { slidesPerView: 2 },
+      1024: { slidesPerView: 3 }
+    }
+  });
+
+  // Zoom functionality
+  const modal = document.getElementById("zoomModal");
+  const modalImg = document.getElementById("zoomImg");
+  const closeBtn = document.querySelector(".zoom-close");
+
+  document.querySelectorAll(".zoomable").forEach(img => {
+    img.addEventListener("click", () => {
+      modal.style.display = "block";
+      modalImg.src = img.src;
+    });
+  });
+
+  closeBtn.addEventListener("click", () => {
+    modal.style.display = "none";
+  });
+
+  window.addEventListener("click", (e) => {
+    if (e.target === modal) {
+      modal.style.display = "none";
+    }
+  });
+
+  function toggleMenu() {
+    document.getElementById("nav-links").classList.toggle("active");
+  }
+
+
+  
+  </script>
+</body>
+</html>
